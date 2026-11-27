@@ -1,0 +1,3 @@
+:HL["/ivan-kolotygin/_next/static/chunks/14lj-jpf_gasb.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"RYvkcjsLslQTwiPt8To-U","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
